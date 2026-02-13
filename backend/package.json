@@ -1,0 +1,18 @@
+{
+  "name": "cms-departement-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/init.js",
+    "dev": "node server.js",
+    "generate-ssl": "node scripts/generate-ssl.js",
+    "init": "node scripts/init.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}

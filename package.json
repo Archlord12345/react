@@ -1,0 +1,18 @@
+{
+  "name": "cms-departement-root",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\" --names \"BACK,FRONT\" --prefix-colors \"green,cyan\"",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "api": "npm --prefix backend run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "multer": "^2.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}
