@@ -1,45 +1,63 @@
-# dependencies
+# Dependencies
 node_modules/
+.pnp
+.pnp.js
 
-# build outputs
-frontend/dist/
+# Testing
+coverage/
+
+# Production / Build
+dist/
+build/
+.vercel
+.output/
+
+# Backend specific
 backend/dist/
-
-# sqlite database files
+backend/certs/
+backend/uploads/
 backend/*.sqlite
 backend/*.sqlite-journal
 backend/*.sqlite.bak-*
 
-# uploads (images uploadées par les admins)
-backend/uploads/
+# Frontend specific
+frontend/dist/
 
-# logs
+# Logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
-*.log
 
-# env files
+# Environment files
 .env
-.env.*
-backend/.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+**/.env
+**/.env.*
+!**/.env.example
 
-# SSL certificates
-backend/certs/
-
-# IDE
+# IDE / Editor
 .vscode/
+!.vscode/extensions.json
 .idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
 # OS files
 .DS_Store
+.DS_Store?
+._*
 Thumbs.db
 desktop.ini
 
-# archives
+# Archives
 *.zip
 *.tar.gz
 *.rar
-
-# lock files (racine uniquement, garder ceux dans frontend/ et backend/)
-/package-lock.json
+*.7z
